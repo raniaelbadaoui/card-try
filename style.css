@@ -1,0 +1,35 @@
+body{margin: 0;
+ }
+ .bodyalign{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.card{
+text-align: center;
+margin: 9%;
+width:500px; 
+background-color: pink;
+border-radius: 5% 5% 5% 5% ;
+box-shadow: 10px 10px 10px 10px gray;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+display: flex;
+}
+img{width: 50%;
+border-radius: 50%;}
+.card ul{
+    text-align: left;
+}
+.button{
+    text-decoration: none;
+    font-weight: bold;
+    padding: 13px;
+    background-color: aqua;
+    border-radius: 15px;
+    margin: 10px;
+    color: black;
+
+}
